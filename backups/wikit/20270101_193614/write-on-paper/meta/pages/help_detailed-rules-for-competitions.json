@@ -1,0 +1,40 @@
+{
+    "name": "help:detailed-rules-for-competitions",
+    "version": 18,
+    "revisions": [
+        {
+            "revision": 2,
+            "global_revision": 1549353746,
+            "author": 8196010,
+            "stamp": 1798775188,
+            "flags": "A",
+            "commentary": "已新增标签：指导。"
+        },
+        {
+            "revision": 1,
+            "global_revision": 1549345975,
+            "author": 8196010,
+            "stamp": 1798731979,
+            "flags": "M",
+            "commentary": "将父页面设置为: \"help:site-rules\"."
+        },
+        {
+            "revision": 0,
+            "global_revision": 1549345963,
+            "author": 8196010,
+            "stamp": 1798731944,
+            "flags": "N",
+            "commentary": ""
+        }
+    ],
+    "files": [],
+    "page_id": 1470431059,
+    "parent": "help:site-rules",
+    "tags": [
+        "指导"
+    ],
+    "title": "竞赛细则",
+    "sitemap_update": 1798775188000,
+    "votings": [],
+    "is_locked": false
+}

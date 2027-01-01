@@ -1,0 +1,48 @@
+{
+    "name": "help:detailed-rules-for-ai-use-administration",
+    "version": 18,
+    "revisions": [
+        {
+            "revision": 3,
+            "global_revision": 1549345907,
+            "author": 8196010,
+            "stamp": 1798731711,
+            "flags": "M",
+            "commentary": "将父页面设置为: \"help:site-rules\"."
+        },
+        {
+            "revision": 2,
+            "global_revision": 1549345899,
+            "author": 8196010,
+            "stamp": 1798731680,
+            "flags": "A",
+            "commentary": "已新增标签：指导。"
+        },
+        {
+            "revision": 1,
+            "global_revision": 1549345885,
+            "author": 8196010,
+            "stamp": 1798731613,
+            "flags": "S",
+            "commentary": ""
+        },
+        {
+            "revision": 0,
+            "global_revision": 1549345871,
+            "author": 8196010,
+            "stamp": 1798731565,
+            "flags": "N",
+            "commentary": ""
+        }
+    ],
+    "files": [],
+    "page_id": 1470431049,
+    "parent": "help:site-rules",
+    "tags": [
+        "指导"
+    ],
+    "title": "人工智能使用管理细则",
+    "sitemap_update": 1798731711000,
+    "votings": [],
+    "is_locked": false
+}
